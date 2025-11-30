@@ -1,0 +1,5 @@
+<map id="BhsCoreTestTask.MyObjects.SceneObjectOnSurface" name="BhsCoreTestTask.MyObjects.SceneObjectOnSurface">
+<area shape="rect" id="Node000001" title="Base class for objects on a 2D surface." alt="" coords="5,120,202,163"/>
+<area shape="rect" id="Node000002" href="$struct_bhs_core_test_task_1_1_my_objects_1_1_point_on_surface.html" title="2D point on a surface" alt="" coords="5,5,202,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="106,62,106,120,101,119,101,65"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="BhsCoreTestTask.MyObjects.Wall" name="BhsCoreTestTask.MyObjects.Wall">
+<area shape="rect" id="Node000001" title="Wall object defined by start and end positions on a 2D surface." alt="" coords="5,96,227,123"/>
+<area shape="rect" id="Node000002" href="$class_bhs_core_test_task_1_1_my_objects_1_1_scene_object_on_surface.html" title="Base class for objects on a 2D surface." alt="" coords="18,5,214,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="118,62,118,97,114,94,114,66"/>
+</map>

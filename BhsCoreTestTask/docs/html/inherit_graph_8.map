@@ -1,0 +1,7 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$class_bhs_core_test_task_1_1_my_objects_1_1_scene_object_on_surface.html" title="Base class for objects on a 2D surface." alt="" coords="5,23,202,65"/>
+<area shape="rect" id="Node000001" href="$class_bhs_core_test_task_1_1_my_objects_1_1_ball.html" title="Ball object defined by position, radius, and velocity on a 2D surface." alt="" coords="251,5,470,32"/>
+<area shape="poly" id="edge2_Node000000_Node000001" title=" " alt="" coords="217,30,253,29,248,30,218,35"/>
+<area shape="rect" id="Node000002" href="$class_bhs_core_test_task_1_1_my_objects_1_1_wall.html" title="Wall object defined by start and end positions on a 2D surface." alt="" coords="250,56,471,83"/>
+<area shape="poly" id="edge3_Node000000_Node000002" title=" " alt="" coords="217,53,252,58,246,58,217,58"/>
+</map>
